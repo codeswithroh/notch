@@ -1,0 +1,327 @@
+[
+ {
+  "id": "0027196626271563776-0000000003",
+  "kind": "tap_settled",
+  "at": 1797684695,
+  "tx": "f9de3e668fa309687ee18805e24631bf5f1f9a9811729d7c7da7396623438cca",
+  "data": {
+   "amount": {
+    "$n": "50000000"
+   },
+   "count": 11,
+   "card": 1,
+   "stall": 4
+  }
+ },
+ {
+  "id": "0027196626271563776-0000000002",
+  "kind": "tap_settled",
+  "at": 1797684695,
+  "tx": "f9de3e668fa309687ee18805e24631bf5f1f9a9811729d7c7da7396623438cca",
+  "data": {
+   "amount": {
+    "$n": "25000000"
+   },
+   "count": 10,
+   "card": 1,
+   "stall": 3
+  }
+ },
+ {
+  "id": "0027196626271563776-0000000001",
+  "kind": "tap_settled",
+  "at": 1797684695,
+  "tx": "f9de3e668fa309687ee18805e24631bf5f1f9a9811729d7c7da7396623438cca",
+  "data": {
+   "amount": {
+    "$n": "40000000"
+   },
+   "count": 9,
+   "card": 1,
+   "stall": 2
+  }
+ },
+ {
+  "id": "0027196626271563776-0000000000",
+  "kind": "tap_settled",
+  "at": 1797684695,
+  "tx": "f9de3e668fa309687ee18805e24631bf5f1f9a9811729d7c7da7396623438cca",
+  "data": {
+   "amount": {
+    "$n": "50000000"
+   },
+   "count": 8,
+   "card": 1,
+   "stall": 1
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000010",
+  "kind": "settled",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "amount": {
+    "$n": "200000000"
+   },
+   "total": {
+    "$n": "200000000"
+   },
+   "purse": 2,
+   "stall": 5
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000009",
+  "kind": "overspent",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "covered": {
+    "$n": "200000000"
+   },
+   "market": 1,
+   "purse": 2
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000008",
+  "kind": "settled",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "amount": {
+    "$n": "200000000"
+   },
+   "total": {
+    "$n": "200000000"
+   },
+   "purse": 2,
+   "stall": 4
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000007",
+  "kind": "overspent",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "covered": {
+    "$n": "200000000"
+   },
+   "market": 1,
+   "purse": 2
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000006",
+  "kind": "settled",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "amount": {
+    "$n": "200000000"
+   },
+   "total": {
+    "$n": "200000000"
+   },
+   "purse": 2,
+   "stall": 3
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000005",
+  "kind": "overspent",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "covered": {
+    "$n": "200000000"
+   },
+   "market": 1,
+   "purse": 2
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000004",
+  "kind": "settled",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "amount": {
+    "$n": "200000000"
+   },
+   "total": {
+    "$n": "200000000"
+   },
+   "purse": 2,
+   "stall": 2
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000003",
+  "kind": "overspent",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "covered": {
+    "$n": "200000000"
+   },
+   "market": 1,
+   "purse": 2
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000002",
+  "kind": "settled",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "amount": {
+    "$n": "32500000"
+   },
+   "total": {
+    "$n": "32500000"
+   },
+   "purse": 1,
+   "stall": 2
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000001",
+  "kind": "settled",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "amount": {
+    "$n": "200000000"
+   },
+   "total": {
+    "$n": "200000000"
+   },
+   "purse": 2,
+   "stall": 1
+  }
+ },
+ {
+  "id": "0027196621976576000-0000000000",
+  "kind": "settled",
+  "at": 1797684690,
+  "tx": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+  "data": {
+   "amount": {
+    "$n": "65000000"
+   },
+   "total": {
+    "$n": "65000000"
+   },
+   "purse": 1,
+   "stall": 1
+  }
+ },
+ {
+  "id": "0027196613386633216-0000000000",
+  "kind": "card_issued",
+  "at": 1797684680,
+  "tx": "14820fa1a670fd6ad8fcf83340c15ddf8017dab00567c2e8e3bad1bdf78ba358",
+  "data": {
+   "card": 1,
+   "deposit": {
+    "$n": "200000000"
+   },
+   "market": 1
+  }
+ },
+ {
+  "id": "0027196609091706880-0000000001",
+  "kind": "purse_opened",
+  "at": 1797684675,
+  "tx": "e6f3f89ac21d158916a13fde0ae43bcbb9c850b8622de1f150562a78b822b48b",
+  "data": {
+   "deposit": {
+    "$n": "200000000"
+   },
+   "purse": 2,
+   "reserve": {
+    "$n": "800000000"
+   },
+   "market": 1
+  }
+ },
+ {
+  "id": "0027196609091706880-0000000000",
+  "kind": "purse_opened",
+  "at": 1797684675,
+  "tx": "e6f3f89ac21d158916a13fde0ae43bcbb9c850b8622de1f150562a78b822b48b",
+  "data": {
+   "deposit": {
+    "$n": "200000000"
+   },
+   "purse": 1,
+   "reserve": {
+    "$n": "800000000"
+   },
+   "market": 1
+  }
+ },
+ {
+  "id": "0027196604796706816-0000000006",
+  "kind": "market_created",
+  "at": 1797684670,
+  "tx": "2e38fac35699b3d963566b67b4dd08152a24fac1b60aa3c4b925fecf143de461",
+  "data": {
+   "operator": "GDYIVHQ3673H2M76Q5SCCZXGVZ5HPM2F5OJDFCOVWB6DU4ZOFERRLUNA",
+   "market": 1
+  }
+ },
+ {
+  "id": "0027196604796706816-0000000004",
+  "kind": "stall_admitted",
+  "at": 1797684670,
+  "tx": "2e38fac35699b3d963566b67b4dd08152a24fac1b60aa3c4b925fecf143de461",
+  "data": {
+   "stall": 5,
+   "market": 1
+  }
+ },
+ {
+  "id": "0027196604796706816-0000000003",
+  "kind": "stall_admitted",
+  "at": 1797684670,
+  "tx": "2e38fac35699b3d963566b67b4dd08152a24fac1b60aa3c4b925fecf143de461",
+  "data": {
+   "stall": 4,
+   "market": 1
+  }
+ },
+ {
+  "id": "0027196604796706816-0000000002",
+  "kind": "stall_admitted",
+  "at": 1797684670,
+  "tx": "2e38fac35699b3d963566b67b4dd08152a24fac1b60aa3c4b925fecf143de461",
+  "data": {
+   "stall": 3,
+   "market": 1
+  }
+ },
+ {
+  "id": "0027196604796706816-0000000001",
+  "kind": "stall_admitted",
+  "at": 1797684670,
+  "tx": "2e38fac35699b3d963566b67b4dd08152a24fac1b60aa3c4b925fecf143de461",
+  "data": {
+   "stall": 2,
+   "market": 1
+  }
+ },
+ {
+  "id": "0027196604796706816-0000000000",
+  "kind": "stall_admitted",
+  "at": 1797684670,
+  "tx": "2e38fac35699b3d963566b67b4dd08152a24fac1b60aa3c4b925fecf143de461",
+  "data": {
+   "stall": 1,
+   "market": 1
+  }
+ }
+]

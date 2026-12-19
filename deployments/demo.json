@@ -1,0 +1,22 @@
+{
+  "ranAt": "2026-12-19T12:51:41.024Z",
+  "contract": "CCVRTMDL565XKYZDOBLMYSLCJVBGTEJHGWWERXCXWQQZ2U3UFJYWSZDL",
+  "market": 1,
+  "honestPurse": 1,
+  "cheatPurse": 2,
+  "card": 1,
+  "owed": {
+    "1": "315000000",
+    "2": "272500000",
+    "3": "225000000",
+    "4": "250000000",
+    "5": "200000000"
+  },
+  "transactions": {
+    "createMarket": "2e38fac35699b3d963566b67b4dd08152a24fac1b60aa3c4b925fecf143de461",
+    "openPurses": "e6f3f89ac21d158916a13fde0ae43bcbb9c850b8622de1f150562a78b822b48b",
+    "issueCards": "14820fa1a670fd6ad8fcf83340c15ddf8017dab00567c2e8e3bad1bdf78ba358",
+    "settle": "872c1c71addf6e304234d174bdd55c72f8576bc6d50ceeed2438a0eaa0bbcc23",
+    "settleTaps": "f9de3e668fa309687ee18805e24631bf5f1f9a9811729d7c7da7396623438cca"
+  }
+}

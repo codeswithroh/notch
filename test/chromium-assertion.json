@@ -1,0 +1,7 @@
+{
+  "about": "Signed by Chromium’s virtual FIDO2 security key for $5.00 at stall 1. Contract id is 32 bytes of 7.",
+  "key": "04407ea8adb6a5b5edea13d62af27089090c58b10df481cabce16ed43bd92387827c5be1c1ee7d191daee0ccaae5bfe8ac49bfbc5385bae58917ec5730886a70f9",
+  "authData": "49960de5880e8c687434170f6476605b8fe4aeb9a28632c7995cf3ba831d97630100000002",
+  "clientData": "{\"type\":\"webauthn.get\",\"challenge\":\"tR0u6NB2sHJgQY-TZdOf-8upXNeCH5CpTvfOQmQEH-I\",\"origin\":\"http://localhost:4179\",\"crossOrigin\":false}",
+  "der": "3045022100cebd380c53c797c74aca45aaac67b3018b79689bdb21936adb04b405000c572702200b27fb6d9e351793ae36e542a3c8011a662eaf17274ac2d90c765fe9866edbd8"
+}

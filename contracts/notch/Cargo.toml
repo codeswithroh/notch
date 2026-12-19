@@ -1,0 +1,20 @@
+[package]
+name = "notch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+# hazmat-address: reads the raw contract id that goes into every signed note.
+soroban-sdk = { workspace = true, features = ["hazmat-address"] }
+
+[dev-dependencies]
+base64 = "0.22"
+p256 = { version = "0.13", features = ["ecdsa"] }
+proptest = "1"
+soroban-sdk = { workspace = true, features = ["testutils"] }
