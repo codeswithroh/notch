@@ -7,6 +7,8 @@ Pay with no internet, using a phone or a tap card. The stall is paid on Stellar 
 
 Notch is for people who run markets where the network fails: aid programmes that hand out vouchers, festivals, co-ops, towns with regular outages. The organiser funds purses in digital dollars. Shoppers pay by showing a code or tapping a card. They never need a Stellar account, a wallet or a signal.
 
+**Live:** https://notch-khaki-eight.vercel.app
+
 ![The dashboard of a finished market](public/books.png)
 
 ## How to run
